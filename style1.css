@@ -1,0 +1,113 @@
+/* ini untuk bagian belakan tampilan CV dan mengatur keseluruhan jenis hururp*/
+body {
+  background-color: #4d7197ad; /* soft light grey */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+/* ini tuh berguna kayak buat tampilan cvnya ada di dalam lembarr kertas */
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 40px;
+}
+
+/* Pengaturan tampilan header, Flex tuh buat tulisannya flexible di samping photo */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 2px solid #0f1c4d;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+}
+
+/* Ini pengaturan header photo, object fit itu biar gambarnya bagus dan menyesuaikan ga miring atau keliatan di zoom*/
+.header .photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0f1c4d;
+}
+
+/* ini buat pengaturan h1 */
+.header h1 {
+  margin: 0;
+  font-size: 36px;
+  color: #0f1c4d;
+  letter-spacing: 1px;
+}
+
+/* ini untuk pengaturan kontak alias tulisan di samping gambar/photo */
+.contact {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Pengaturan untuk h2 */
+h2 {
+  color: #1a3b7c;
+  font-size: 22px;
+  margin-top: 30px;
+  margin-bottom: 12px;
+  border-left: 4px solid #16396e;
+  padding-left: 10px;
+}
+
+/* pengaturan  kayak deskripsi biasa ajh */
+.small {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* Pengaturan tabel */
+table {
+  width: 100%;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  text-align: center;
+  padding: 12px 10px;
+  border-bottom: 1px solid #d0d4e0;
+}
+
+table th {
+  background-color: #0f1c4d; /* biru navy gelap */
+  color: #ffffff;
+  font-weight: 600;
+  border-bottom: 2px solid #0f1c4d;
+}
+
+/* Hover efek */
+table tr:hover td {
+  background-color: #e0e6f3;
+}
+ul.small {
+  padding-left: 22px;
+  margin-bottom: 12px;
+  background-color: #f4f6fb;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+/* pengaturan strong tuh biasanya yangkayak teks bold */
+strong,
+a {
+  color: #0f1c4d;
+  text-decoration: none;
+}
+
+/* pengaturan paragraf */
+p.small {
+  background-color: #f4f6fb;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
